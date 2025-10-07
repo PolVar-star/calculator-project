@@ -8,8 +8,18 @@ def multiply(a, b):
 def divide(a, b):
     if b != 0:
         return a / b
+
+def power(a, b):
+    return a ** b
+def square_root(a):
+    return a ** 0.5
+
     else:
         return "Ошибка: деление на ноль"
 
-print("Простой калькулятор")
-print("Доступные операции: +, -, *, /")
+print("Улучшенный калькулятор")
+print("Доступные операции: +, -, *, /, ^, sqrt")
+bash
+
+
+
